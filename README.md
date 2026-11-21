@@ -1,3 +1,5 @@
+<img src="docs/brand/logo.svg" width="96" alt="pele-cli logo">
+
 # pele-cli
 
 Render a [Mermaid](https://mermaid.js.org/) diagram to a PNG from one self-contained binary. It embeds the [pele.run](https://pele.run) renderer, so it needs no Node, no browser, no network and no installed fonts.
