@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">pele-cli logo: two diagram nodes joined by an arrow</title>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#100f0f" stroke="#403e3c" stroke-width="2"/>
+  <path d="M42 52 V89 H56" fill="none" stroke="#fffcf0" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M55 79 L68 89 L55 99 Z" fill="#fffcf0"/>
+  <rect x="20" y="26" width="44" height="28" rx="7" fill="#fffcf0"/>
+  <rect x="68" y="75" width="40" height="28" rx="7" fill="#da702c"/>
+</svg>

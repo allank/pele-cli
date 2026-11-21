@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title">
+  <title id="title">pele-cli: Mermaid to PNG in one offline binary</title>
+  <rect width="1280" height="640" fill="#fffcf0"/>
+  <rect x="820" y="0" width="460" height="640" fill="#f2f0e5"/>
+
+  <g transform="translate(96 112) scale(0.75)">
+    <rect x="2" y="2" width="124" height="124" rx="28" fill="#100f0f" stroke="#403e3c" stroke-width="2"/>
+    <path d="M42 52 V89 H56" fill="none" stroke="#fffcf0" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M55 79 L68 89 L55 99 Z" fill="#fffcf0"/>
+    <rect x="20" y="26" width="44" height="28" rx="7" fill="#fffcf0"/>
+    <rect x="68" y="75" width="40" height="28" rx="7" fill="#da702c"/>
+  </g>
+
+  <text x="96" y="300" font-family="Inter" font-weight="700" font-size="96" fill="#100f0f">pele-cli</text>
+  <text x="96" y="368" font-family="Inter" font-size="36" fill="#100f0f">Mermaid to PNG in one offline binary.</text>
+  <text x="96" y="416" font-family="Inter" font-size="28" fill="#6f6e69">No Node, no browser, no network needed.</text>
+
+  <rect x="96" y="472" width="640" height="64" rx="10" fill="#100f0f"/>
+  <text x="124" y="512" font-family="JetBrains Mono" font-size="22" fill="#fffcf0"><tspan fill="#da702c">$</tspan> pele-cli render diagram.mmd -o diagram.png</text>
+
+  <image x="896" y="64" width="308" height="512" xlink:href="preview-diagram.png"/>
+</svg>
